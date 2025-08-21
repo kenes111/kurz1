@@ -57,7 +57,7 @@ result2 = (result)**2
 result3 = (result2)-10
 print(result)
 print(result2)
-print("palo")
+print("palo1")
 
 
 
